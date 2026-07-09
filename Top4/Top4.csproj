@@ -1,0 +1,132 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Assets\Pokemon\Back\003.png" />
+    <None Remove="Assets\Pokemon\Back\006.png" />
+    <None Remove="Assets\Pokemon\Back\009.png" />
+    <None Remove="Assets\Pokemon\Back\065.png" />
+    <None Remove="Assets\Pokemon\Back\068.png" />
+    <None Remove="Assets\Pokemon\Back\080.png" />
+    <None Remove="Assets\Pokemon\Back\087.png" />
+    <None Remove="Assets\Pokemon\Back\091.png" />
+    <None Remove="Assets\Pokemon\Back\094.png" />
+    <None Remove="Assets\Pokemon\Back\095.png" />
+    <None Remove="Assets\Pokemon\Back\106.png" />
+    <None Remove="Assets\Pokemon\Back\107.png" />
+    <None Remove="Assets\Pokemon\Back\124.png" />
+    <None Remove="Assets\Pokemon\Back\131.png" />
+    <None Remove="Assets\Pokemon\Back\142.png" />
+    <None Remove="Assets\Pokemon\Back\149.png" />
+    <None Remove="Assets\Pokemon\Back\3.png" />
+    <None Remove="Assets\Pokemon\Back\6.png" />
+    <None Remove="Assets\Pokemon\Back\65.png" />
+    <None Remove="Assets\Pokemon\Back\87.png" />
+    <None Remove="Assets\Pokemon\Back\9.png" />
+    <None Remove="Assets\Pokemon\Back\91.png" />
+    <None Remove="Assets\Pokemon\Back\94.png" />
+    <None Remove="Assets\Pokemon\Front\003.png" />
+    <None Remove="Assets\Pokemon\Front\006.png" />
+    <None Remove="Assets\Pokemon\Front\009.png" />
+    <None Remove="Assets\Pokemon\Front\024.png" />
+    <None Remove="Assets\Pokemon\Front\025.png" />
+    <None Remove="Assets\Pokemon\Front\042.png" />
+    <None Remove="Assets\Pokemon\Front\065.png" />
+    <None Remove="Assets\Pokemon\Front\068.png" />
+    <None Remove="Assets\Pokemon\Front\080.png" />
+    <None Remove="Assets\Pokemon\Front\087.png" />
+    <None Remove="Assets\Pokemon\Front\091.png" />
+    <None Remove="Assets\Pokemon\Front\093.png" />
+    <None Remove="Assets\Pokemon\Front\094.png" />
+    <None Remove="Assets\Pokemon\Front\095.png" />
+    <None Remove="Assets\Pokemon\Front\106.png" />
+    <None Remove="Assets\Pokemon\Front\107.png" />
+    <None Remove="Assets\Pokemon\Front\124.png" />
+    <None Remove="Assets\Pokemon\Front\130.png" />
+    <None Remove="Assets\Pokemon\Front\131.png" />
+    <None Remove="Assets\Pokemon\Front\142.png" />
+    <None Remove="Assets\Pokemon\Front\143.png" />
+    <None Remove="Assets\Pokemon\Front\149.png" />
+    <None Remove="Assets\Pokemon\Front\197.png" />
+    <None Remove="Assets\Pokemon\Front\230.png" />
+    <None Remove="Assets\Pokemon\Front\3.png" />
+    <None Remove="Assets\Pokemon\Front\6.png" />
+    <None Remove="Assets\Pokemon\Front\65.png" />
+    <None Remove="Assets\Pokemon\Front\87.png" />
+    <None Remove="Assets\Pokemon\Front\9.png" />
+    <None Remove="Assets\Pokemon\Front\91.png" />
+    <None Remove="Assets\Pokemon\Front\94.png" />
+    <None Remove="Assets\Trainers\agatha.png" />
+    <None Remove="Assets\Trainers\bruno.png" />
+    <None Remove="Assets\Trainers\lance.png" />
+    <None Remove="Assets\Trainers\lorelei.png" />
+    <None Remove="Assets\Trainers\player.png" />
+    <None Remove="Assets\Trainers\red.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Assets\Audio\" />
+    <Folder Include="Assets\Backgrounds\" />
+    <Folder Include="Assets\UI\" />
+    <Folder Include="Helpers\" />
+    <Folder Include="ViewModels\" />
+    <Folder Include="Styles\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\Pokemon\Back\003.png" />
+    <Resource Include="Assets\Pokemon\Back\006.png" />
+    <Resource Include="Assets\Pokemon\Back\009.png" />
+    <Resource Include="Assets\Pokemon\Back\065.png" />
+    <Resource Include="Assets\Pokemon\Back\068.png" />
+    <Resource Include="Assets\Pokemon\Back\080.png" />
+    <Resource Include="Assets\Pokemon\Back\087.png" />
+    <Resource Include="Assets\Pokemon\Back\091.png" />
+    <Resource Include="Assets\Pokemon\Back\094.png" />
+    <Resource Include="Assets\Pokemon\Back\095.png" />
+    <Resource Include="Assets\Pokemon\Back\106.png" />
+    <Resource Include="Assets\Pokemon\Back\107.png" />
+    <Resource Include="Assets\Pokemon\Back\124.png" />
+    <Resource Include="Assets\Pokemon\Back\131.png" />
+    <Resource Include="Assets\Pokemon\Back\142.png" />
+    <Resource Include="Assets\Pokemon\Back\149.png" />
+    <Resource Include="Assets\Pokemon\Front\003.png" />
+    <Resource Include="Assets\Pokemon\Front\006.png" />
+    <Resource Include="Assets\Pokemon\Front\009.png" />
+    <Resource Include="Assets\Pokemon\Front\024.png" />
+    <Resource Include="Assets\Pokemon\Front\025.png" />
+    <Resource Include="Assets\Pokemon\Front\042.png" />
+    <Resource Include="Assets\Pokemon\Front\065.png" />
+    <Resource Include="Assets\Pokemon\Front\068.png" />
+    <Resource Include="Assets\Pokemon\Front\080.png" />
+    <Resource Include="Assets\Pokemon\Front\087.png" />
+    <Resource Include="Assets\Pokemon\Front\091.png" />
+    <Resource Include="Assets\Pokemon\Front\093.png" />
+    <Resource Include="Assets\Pokemon\Front\094.png" />
+    <Resource Include="Assets\Pokemon\Front\095.png" />
+    <Resource Include="Assets\Pokemon\Front\106.png" />
+    <Resource Include="Assets\Pokemon\Front\107.png" />
+    <Resource Include="Assets\Pokemon\Front\124.png" />
+    <Resource Include="Assets\Pokemon\Front\130.png" />
+    <Resource Include="Assets\Pokemon\Front\131.png" />
+    <Resource Include="Assets\Pokemon\Front\142.png" />
+    <Resource Include="Assets\Pokemon\Front\143.png" />
+    <Resource Include="Assets\Pokemon\Front\149.png" />
+    <Resource Include="Assets\Pokemon\Front\197.png" />
+    <Resource Include="Assets\Pokemon\Front\230.png" />
+    <Resource Include="Assets\Trainers\agatha.png" />
+    <Resource Include="Assets\Trainers\bruno.png" />
+    <Resource Include="Assets\Trainers\lance.png" />
+    <Resource Include="Assets\Trainers\lorelei.png" />
+    <Resource Include="Assets\Trainers\player.png" />
+    <Resource Include="Assets\Trainers\red.png" />
+  </ItemGroup>
+
+</Project>
